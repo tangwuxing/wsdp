@@ -1,0 +1,46 @@
+# Keil 编译输出目录
+Objects/
+Listings/
+
+# Keil 编译生成文件
+*.axf
+*.bfn
+*.build_log.htm
+*.dep
+*.htm
+*.iex
+*.lnp
+*.lst
+*.map
+*.m51
+*.obj
+*.scr
+*.sct
+*.tra
+*.crf
+*.o
+*.d
+
+# 用户下载到目标板的固件文件
+*.bin
+*.hex
+
+# Keil 临时文件
+*.uvguix.*
+*.uvopt
+*.uvoptx
+*.uvproj
+*.uvprojx.bak
+*.bak
+*.tmp
+*.log
+
+# 备份文件
+*~
+*.old
+*.backup
+
+# 如果用仿真器，有些日志文件也可忽略
+*.dmp
+*.log
+*.trc
